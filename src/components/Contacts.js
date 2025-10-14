@@ -27,10 +27,10 @@ const Contacts = () => {
                 jaysh2222@gmail.com
               </a>
             </div>
-            <div className="mb-4 mt-8">
+            {/* <div className="mb-4 mt-8">
               <FaPhone className="inline-block text-green-400 mr-2"></FaPhone>
               <span>+6263841606</span>
-            </div>
+            </div> */}
             <div className="mb-4 mt-8">
               <FaMapMarkerAlt className="inline-block text-green-400 mr-2"></FaMapMarkerAlt>
               <span>

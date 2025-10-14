@@ -16,7 +16,7 @@ const Footer = () => {
               Chattisgarh, specialised in web and software development
             </p>
           </div>
-          <div className="flex-1 w-full">
+          {/* <div className="flex-1 w-full">
             <form className="flex items-center justify-center">
               <input
                 type="email"
@@ -30,10 +30,10 @@ const Footer = () => {
                 Subscribe
               </button>
             </form>
-          </div>
+          </div> */}
         </div>
 
-        <div className="border-t border-gray-600 pt-4 flex flex-col md:flex-row justify-between items-center">
+        <div className="border-t border-gray-600 pt-4 flex flex-row justify-between items-center">
           <p className="text-gray-400">&copy; {new Date().getFullYear()}</p>
           <div className="flex space-x-4 my-4 md:my-0">
             {/* <a

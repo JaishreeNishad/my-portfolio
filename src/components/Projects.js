@@ -3,13 +3,13 @@ import React from "react";
 const projects = [
   {
     id: 1,
-    name: "Operose",
-    technologies:
-      "Creating visually appealing and user-friendly web designs by React-JS",
-    image: "WhatsApp_Image_2024-08-25_at_6.35.05_PM-removebg-preview (1).png",
-    github: "https://github.com/AmanPatel2003/rose",
-    website: "https://rose-five-lime.vercel.app/",
+    name: "Retpro",
+    technologies: "Next.js",
+    image: "/RBR Logo 2.png",
+    github: "https://github.com/AmanPatel2003/retired-but-ready",
+    website: "https://retired-but-ready.vercel.app/",
   },
+
   // {
   //   id: 2,
   //   name: "Consent-Foundation",
@@ -20,6 +20,14 @@ const projects = [
   // },
   {
     id: 2,
+    name: "Concur",
+    technologies: "React.js, Node.js",
+    image: "/concur-logo.png",
+    github: "https://github.com/concur-live/genie-frontend",
+    website: "https://bahu-saas.vercel.app/",
+  },
+  {
+    id: 3,
     name: "Catax",
     technologies: "Next.js",
     image:
@@ -27,14 +35,7 @@ const projects = [
     github: "https://github.com/cataxapp/2024",
     website: "https://2024-catax.vercel.app/",
   },
-  {
-    id: 3,
-    name: "Concur",
-    technologies: "React.js, Node.js",
-    image: "/concur-logo.png",
-    github: "https://github.com/concur-live/genie-frontend",
-    website: "https://bahu-saas.vercel.app/",
-  },
+
   // {
   //   id: 5,
   //   name: "Castody",
@@ -54,11 +55,12 @@ const projects = [
   },
   {
     id: 5,
-    name: "Retpro",
-    technologies: "Next.js",
-    image: "/RBR Logo 2.png",
-    github: "https://github.com/AmanPatel2003/retired-but-ready",
-    website: "https://retired-but-ready.vercel.app/",
+    name: "Operose",
+    technologies:
+      "Creating visually appealing and user-friendly web designs by React-JS",
+    image: "WhatsApp_Image_2024-08-25_at_6.35.05_PM-removebg-preview (1).png",
+    github: "https://github.com/AmanPatel2003/rose",
+    website: "https://rose-five-lime.vercel.app/",
   },
 ];
 

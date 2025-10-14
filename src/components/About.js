@@ -4,11 +4,11 @@ import React from "react";
 const About = () => {
   return (
     <div
-      className="bg-black text-white pt-5 pb-16 h-[calc(100vh-200px)]  overflow-y-auto scrollbar-hide"
+      className="bg-black text-white p-5 pb-16 h-[calc(100vh-150px)]  overflow-y-auto scrollbar-hide pt-5"
       id="about"
     >
       <div className="container mx-auto px-8 md:px-16 lg:px-24">
-        <h2 className="text-4xl font-bold text-center mb-12">About Me</h2>
+        <h2 className="text-4xl font-bold text-center pt-3">About Me</h2>
         <div className="flex flex-col md:flex-row items-center md:space-x-12">
           <Image
             src="/jaishreePic.jpg"
@@ -40,7 +40,7 @@ const About = () => {
               </div>
               <div className="flex items-center">
                 <label htmlFor="htmlandcss" className="w-2/12">
-                  React JS
+                  JavaScript
                 </label>
                 <div className="grow bg-gray-800 rounded-full h-2.5">
                   <div className="bg-gradient-to-r from-green-400 to-blue-500 transform transition-transform duration-300 hover:scale-105 rounded-full w-11/12 h-2.5"></div>
@@ -52,7 +52,7 @@ const About = () => {
                   Node JS
                 </label>
                 <div className="grow bg-gray-800 rounded-full h-2.5">
-                  <div className="bg-gradient-to-r from-green-400 to-blue-500 transform transition-transform duration-300 hover:scale-105 rounded-full w-9/12 h-2.5"></div>
+                  <div className="bg-gradient-to-r from-green-400 to-blue-500 transform transition-transform duration-300 hover:scale-105 rounded-full w-5/12 h-2.5"></div>
                 </div>
               </div>
               <div className="flex items-center">
@@ -68,7 +68,7 @@ const About = () => {
                   Next JS
                 </label>
                 <div className="grow bg-gray-800 rounded-full h-2.5">
-                  <div className="bg-gradient-to-r from-green-400 to-blue-500 transform transition-transform duration-300 hover:scale-105 rounded-full w-12/12 h-2.5"></div>
+                  <div className="bg-gradient-to-r from-green-400 to-blue-500 transform transition-transform duration-300 hover:scale-105 rounded-full w-11/12 h-2.5"></div>
                 </div>
               </div>
               <div className="flex items-center">
@@ -79,24 +79,18 @@ const About = () => {
                   <div className="bg-gradient-to-r from-green-400 to-blue-500 transform transition-transform duration-300 hover:scale-105 rounded-full w-5/12 h-2.5"></div>
                 </div>
               </div>
-              <div className="mt-12 flex justify-between text-center">
-                <div className="mt-4">
+              <div className=" flex gap-7 text-center">
+                <div className="">
                   <h3 className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-blue-500">
-                    1+
+                    1.5+
                   </h3>
                   <p>Years Experience</p>
                 </div>
-                <div className="mt-4">
+                <div className="">
                   <h3 className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-blue-500">
-                    10+
+                    5+
                   </h3>
                   <p>Projects Completed</p>
-                </div>
-                <div className="mt-4">
-                  <h3 className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-blue-500">
-                    10+
-                  </h3>
-                  <p>Happy Clients</p>
                 </div>
               </div>
             </div>

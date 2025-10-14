@@ -9,7 +9,7 @@ const Navbar = () => {
   const links = [
     { href: "/", label: "Home" },
     { href: "/about", label: "About" },
-    { href: "/services", label: "Services" },
+    // { href: "/services", label: "Services" },
     { href: "/project", label: "Projects" },
     { href: "/contacts", label: "Contact" },
   ];
